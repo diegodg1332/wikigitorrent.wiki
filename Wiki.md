@@ -1,5 +1,6 @@
-Welcome to the wikigitorrent 
-Hoy hemos formado los equipos y nuestro nombre ha nacido de un increíble brainstorming git y torrent, todos odiamos git y todos amamos compartir archivos online de torrents de origen no lícito o eso dice la ley ;)
+Welcome to the wikigitorrent <br>
+
+Nos hemos ubicado con nuestro equipo y nuestro nombre ha nacido de un increíble brainstorming en común después del primer café. Combinamos el nombre de  Git, el progrma creado por Linus Torvalds y torrent, nuestra forma favorita de compartir archivos. Todos odiamos git (por el momento) y todos amamos usar torrents ;)
 
 
 
